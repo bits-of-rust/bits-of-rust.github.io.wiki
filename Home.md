@@ -8,6 +8,7 @@ It is mostly used to keep track of screen cast ideas.
 - [ ] Owning
 - [ ] Borrowing
 - [ ] Lifetime
+- [ ] `format!`
 
 [sublime-text]: http://www.sublimetext.com/
 [rust-lang]: https://www.rust-lang.org/
